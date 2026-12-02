@@ -44,7 +44,6 @@ import com.ultron.assistant.ui.theme.HudTextSecondary
 
 /**
  * Capabilities & Skills browser adapted from JARVIS SkillsScreen & skills/*.json.
- */
 @Composable
 fun SkillsScreen(
     state: UltronUiState,
@@ -185,4 +184,3 @@ private fun SkillCard(
         }
     }
 }
-*/
