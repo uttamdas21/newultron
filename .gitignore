@@ -1,0 +1,17 @@
+# Gradle & Build Outputs
+.gradle/
+build/
+app/build/
+captures/
+.navigation/
+output.json
+
+# IDE & Local Env
+*.iml
+.idea/
+local.properties
+.DS_Store
+*.apk
+*.aab
+*.jks
+*.keystore
